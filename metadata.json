@@ -1,0 +1,6 @@
+{
+  "name": "Oakwood Veterinary Studio",
+  "description": "The Modern Pet Wellness Studio — compassionate veterinary medicine, modern in-house diagnostics, and personalised lifelong care for dogs and cats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

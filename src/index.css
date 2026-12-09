@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF5E8;
+  --color-ivory-deep: #F1E9D6;
+  --color-ivory-surface: #FFFDF8;
+  --color-navy: #0A1128;
+  --color-navy-muted: #2A3452;
+  --color-navy-subtle: #505B78;
+  --color-apricot: #FFBF69;
+  --color-emerald: #00A676;
+  --color-emerald-dark: #008760;
+  --color-coral: #F4442E;
+  --color-coral-soft: #FE5F55;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-navy);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-emerald);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-emerald);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+
+@keyframes gentle-float-delayed {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: gentle-float 6.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-float-delayed {
+  animation: gentle-float-delayed 7.5s cubic-bezier(0.37, 0, 0.63, 1) 1.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none;
+  }
+}
