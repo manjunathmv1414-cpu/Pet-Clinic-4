@@ -1,14 +1,25 @@
+import heroVetDogImg from '../assets/images/hero_vet_golden_retriever_1795256772808.jpg';
+import aboutCatCareImg from '../assets/images/about_clinic_cat_care_1795256762475.jpg';
+import diagnosticsLabImg from '../assets/images/service_diagnostics_lab_1795256762556.jpg';
+import doctorElenaImg from '../assets/images/doctor_elena_vance_1795256771200.jpg';
+import doctorMarcusImg from '../assets/images/doctor_marcus_chen_1795256780840.jpg';
+import doctorNiaImg from '../assets/images/doctor_amara_okafor_1795257525095.jpg';
+import facilityReceptionImg from '../assets/images/facility_reception_lounge_1795256762067.jpg';
+import facilityConsultImg from '../assets/images/facility_consultation_suite_1795256929370.jpg';
+import puppyCheckupImg from '../assets/images/pet_wellness_puppy_checkup_1795256775052.jpg';
+import seniorLabradorImg from '../assets/images/pet_senior_care_labrador_1795256793399.jpg';
+
 export const CLINIC_IMAGES = {
-  heroVetDog: '/src/assets/images/hero_vet_golden_retriever_1795256772808.jpg',
-  aboutCatCare: '/src/assets/images/about_clinic_cat_care_1795256762475.jpg',
-  diagnosticsLab: '/src/assets/images/service_diagnostics_lab_1795256762556.jpg',
-  doctorElena: '/src/assets/images/doctor_elena_vance_1795256771200.jpg',
-  doctorMarcus: '/src/assets/images/doctor_marcus_chen_1795256780840.jpg',
-  doctorNia: '/src/assets/images/doctor_amara_okafor_1795257525095.jpg',
-  facilityReception: '/src/assets/images/facility_reception_lounge_1795256762067.jpg',
-  facilityConsult: '/src/assets/images/facility_consultation_suite_1795256929370.jpg',
-  puppyCheckup: '/src/assets/images/pet_wellness_puppy_checkup_1795256775052.jpg',
-  seniorLabrador: '/src/assets/images/pet_senior_care_labrador_1795256793399.jpg',
+  heroVetDog: heroVetDogImg,
+  aboutCatCare: aboutCatCareImg,
+  diagnosticsLab: diagnosticsLabImg,
+  doctorElena: doctorElenaImg,
+  doctorMarcus: doctorMarcusImg,
+  doctorNia: doctorNiaImg,
+  facilityReception: facilityReceptionImg,
+  facilityConsult: facilityConsultImg,
+  puppyCheckup: puppyCheckupImg,
+  seniorLabrador: seniorLabradorImg,
 } as const;
 
 export const CLINIC_INFO = {
